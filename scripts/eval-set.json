@@ -1,0 +1,194 @@
+[
+  {
+    "id": "ec-01",
+    "category": "exact_code",
+    "question": "What is Format No. SMIL/IT/F0003 used for?",
+    "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+    "expectedPages": [8],
+    "notes": "Data Transfer from one PC/Laptop to another requires HOD written permission per Format No. SMIL/IT/F0003."
+  },
+  {
+    "id": "ec-02",
+    "category": "exact_code",
+    "question": "What permission is required under Format No. SMIL/IT/Format-2?",
+    "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+    "expectedPages": [8],
+    "notes": "Shifting of Desktop PC requires written permission as per Format No. SMIL/IT/Format-2 from Admin Dept. in consultation with IT."
+  },
+  {
+    "id": "ec-03",
+    "category": "exact_code",
+    "question": "What is the date of commencement for Master Policy No. GSLI 600668?",
+    "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+    "expectedPages": [116],
+    "notes": "GSLIS Claim Form B lists Master Policy No. GSLI 600668, Date of commencement: 20 Sept 1992."
+  },
+  {
+    "id": "ec-04",
+    "category": "exact_code",
+    "question": "Which co-operative society holds Registration Number A-1028 and when was it registered?",
+    "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+    "expectedPages": [162],
+    "notes": "IIM Staff Co-operative Credit & Supply Society Ltd Ahmedabad (Registration Number A-1028, Dated 01-12-1964)."
+  },
+  {
+    "id": "ec-05",
+    "category": "exact_code",
+    "question": "What is the official email address format on the kthmcollege.ac.in domain for faculty and staff?",
+    "expectedDocument": "21_IT_Policy.pdf",
+    "expectedPages": [13],
+    "notes": "Official college email address is username@kthmcollege.ac.in."
+  },
+  {
+    "id": "ec-06",
+    "category": "exact_code",
+    "question": "Who are the regular doctors listed at the IIMA Dispensary (Extn.4777)?",
+    "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+    "expectedPages": [118],
+    "notes": "Dispensary directory under Extn.4777 lists regular doctors and timings."
+  },
+  {
+    "id": "ec-07",
+    "category": "exact_code",
+    "question": "Which national Act does the CMGI Policy operate in conjunction with regarding workplace sexual harassment?",
+    "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+    "expectedPages": [59],
+    "notes": "CMGI Policy is followed in conjunction with Sexual Harassment of Women at Workplace Act, 2013 (14 of 2013)."
+  },
+  {
+    "id": "ec-08",
+    "category": "exact_code",
+    "question": "What do the committee acronyms SEDC and OEDC stand for in the staff performance evaluation process?",
+    "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+    "expectedPages": [86],
+    "notes": "SEDC (Staff Evaluation and Development Committee) and OEDC (Officer's Evaluations and Development Committee)."
+  },
+  {
+    "id": "nf-01",
+    "category": "numeric_fact",
+    "question": "What is the average internet leased line bandwidth provided by BSNL at KTHM College?",
+    "expectedDocument": "21_IT_Policy.pdf",
+    "expectedPages": [3],
+    "notes": "BSNL internet leased line with 147 Mbps average bandwidth."
+  },
+  {
+    "id": "nf-02",
+    "category": "numeric_fact",
+    "question": "What are the minimum password length, maximum password length, and maximum password age for servers at SMIL?",
+    "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+    "expectedPages": [12],
+    "notes": "Security Policy - Servers: min 8 chars, max 14 chars, maximum password age 30 days."
+  },
+  {
+    "id": "nf-03",
+    "category": "numeric_fact",
+    "question": "How much email storage space is allocated per account at SMIL, and whose written approval is needed for extra space?",
+    "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+    "expectedPages": [17],
+    "notes": "Email Space Allocation: 2000 MB per account."
+  },
+  {
+    "id": "nf-04",
+    "category": "numeric_fact",
+    "question": "What is the maximum cost allowed for a laptop bag before requiring COO approval?",
+    "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+    "expectedPages": [6],
+    "notes": "Laptop bag cost more than Rs. 1000/- requires approval from COO."
+  },
+  {
+    "id": "nf-05",
+    "category": "numeric_fact",
+    "question": "What average hardware uptime percentage and onsite support response time are required from the AMC provider?",
+    "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+    "expectedPages": [20],
+    "notes": "Support Policy: average uptime 97.5%, onsite support within 120 minutes of Call Logging time."
+  },
+  {
+    "id": "nf-06",
+    "category": "numeric_fact",
+    "question": "How many days of Casual Leave are admissible to an employee in a calendar year?",
+    "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+    "expectedPages": [79],
+    "notes": "Clause 5.1.1: Casual leave admissible to an employee is eight days for a calendar year."
+  },
+  {
+    "id": "nf-07",
+    "category": "numeric_fact",
+    "question": "How many days of Paternity Leave can be granted to an eligible male employee?",
+    "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+    "expectedPages": [83],
+    "notes": "Clause 5.7.1: Paternity Leave for a period of 15 days."
+  },
+  {
+    "id": "nf-08",
+    "category": "numeric_fact",
+    "question": "What is the Group Term Insurance sum insured coverage for Faculty Members and Group A through Group D staff?",
+    "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+    "expectedPages": [115],
+    "notes": "Group Term Insurance Policy: Faculty 1 Cr, Group A 75 Lacs, Group B 50 Lacs, Group C 35 Lacs, Group D 25 Lacs."
+  },
+  {
+    "id": "sp-01",
+    "category": "semantic_paraphrase",
+    "question": "What happens if an employee resigns or leaves the company without handing back their assigned laptop?",
+    "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+    "expectedPages": [6],
+    "notes": "Termination of Employment: leaving without handing over asset is deemed an offence and company initiates legal action."
+  },
+  {
+    "id": "sp-02",
+    "category": "semantic_paraphrase",
+    "question": "Are staff members allowed to bring and connect their own personal laptops for office work?",
+    "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+    "expectedPages": [6],
+    "notes": "Use of Personal Laptop is strictly prohibited and IT will not configure personal computers."
+  },
+  {
+    "id": "sp-03",
+    "category": "semantic_paraphrase",
+    "question": "Can employees install third-party programs on their office computers without IT sign-off?",
+    "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+    "expectedPages": [13],
+    "notes": "Acts Strictly Prohibited: no software or updates can be installed without written approval from IT Department."
+  },
+  {
+    "id": "sp-04",
+    "category": "semantic_paraphrase",
+    "question": "Can an employee run a side business or take up outside paid work without the Director's consent?",
+    "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+    "expectedPages": [41],
+    "notes": "Clause 12: employee should not without written permission of Director engage directly or indirectly in any trade, business, or remunerative commitment."
+  },
+  {
+    "id": "sp-05",
+    "category": "semantic_paraphrase",
+    "question": "When is a patient allowed to claim medical insurance for a procedure that requires staying in the hospital for less than a full day?",
+    "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+    "expectedPages": [112],
+    "notes": "Day care procedures discharged same day / less than 24 hours due to technological advances or general anesthesia."
+  },
+  {
+    "id": "sp-06",
+    "category": "semantic_paraphrase",
+    "question": "Why should users split their computer's hard drive into separate volumes for the operating system and personal files?",
+    "expectedDocument": "21_IT_Policy.pdf",
+    "expectedPages": [21],
+    "notes": "Backups of Data: partition disk into C (OS/software) and D/E (user data) so formatting C after virus corruption protects data."
+  },
+  {
+    "id": "sp-07",
+    "category": "semantic_paraphrase",
+    "question": "Who should students or faculty contact if they notice someone abusing or violating campus computing rules?",
+    "expectedDocument": "21_IT_Policy.pdf",
+    "expectedPages": [11],
+    "notes": "Compliance and Enforcement: community members witnessing violation should notify or file a complaint with appropriate authority at the College office."
+  },
+  {
+    "id": "sp-08",
+    "category": "semantic_paraphrase",
+    "question": "Are students or staff permitted to use campus computers or college email accounts to operate a profit-making venture?",
+    "expectedDocument": "21_IT_Policy.pdf",
+    "expectedPages": [8, 14],
+    "notes": "Prohibited to use college resources to run a business (p. 8) and conducting business for profit using College email/resources is prohibited (p. 14)."
+  }
+]

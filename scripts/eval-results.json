@@ -1,0 +1,4209 @@
+{
+  "generatedAt": "2026-11-30T11:47:32.773Z",
+  "questionCount": 24,
+  "warmupMs": 289.7,
+  "corpus": [
+    {
+      "id": "6d437964-a793-4f81-b79b-c0efc4eee3db",
+      "filename": "IT-and-Cyber-Security-Policy.pdf",
+      "pageCount": 25,
+      "chunkCount": 55
+    },
+    {
+      "id": "8fcbb49e-9076-4e77-a4ca-ad8a9223f14d",
+      "filename": "HR Policy Manual 2023 (8).pdf",
+      "pageCount": 208,
+      "chunkCount": 519
+    },
+    {
+      "id": "034fdb13-cdf5-4dd0-8bb2-ce80e818e809",
+      "filename": "21_IT_Policy.pdf",
+      "pageCount": 33,
+      "chunkCount": 104
+    }
+  ],
+  "overall": {
+    "vector": {
+      "count": 24,
+      "hitAt1Pct": 79.2,
+      "hitAt3Pct": 87.5,
+      "hitAt5Pct": 91.7,
+      "mrrAt5": 0.844,
+      "avgLatencyMs": 12.1
+    },
+    "fts": {
+      "count": 24,
+      "hitAt1Pct": 79.2,
+      "hitAt3Pct": 87.5,
+      "hitAt5Pct": 87.5,
+      "mrrAt5": 0.826,
+      "avgLatencyMs": 42.4
+    },
+    "hybrid": {
+      "count": 24,
+      "hitAt1Pct": 83.3,
+      "hitAt3Pct": 91.7,
+      "hitAt5Pct": 95.8,
+      "mrrAt5": 0.885,
+      "avgLatencyMs": 49.7
+    }
+  },
+  "byCategory": {
+    "exact_code": {
+      "vector": {
+        "count": 8,
+        "hitAt1Pct": 75,
+        "hitAt3Pct": 75,
+        "hitAt5Pct": 87.5,
+        "mrrAt5": 0.781,
+        "avgLatencyMs": 12.7
+      },
+      "fts": {
+        "count": 8,
+        "hitAt1Pct": 100,
+        "hitAt3Pct": 100,
+        "hitAt5Pct": 100,
+        "mrrAt5": 1,
+        "avgLatencyMs": 40.2
+      },
+      "hybrid": {
+        "count": 8,
+        "hitAt1Pct": 100,
+        "hitAt3Pct": 100,
+        "hitAt5Pct": 100,
+        "mrrAt5": 1,
+        "avgLatencyMs": 44.3
+      }
+    },
+    "numeric_fact": {
+      "vector": {
+        "count": 8,
+        "hitAt1Pct": 87.5,
+        "hitAt3Pct": 100,
+        "hitAt5Pct": 100,
+        "mrrAt5": 0.938,
+        "avgLatencyMs": 11.7
+      },
+      "fts": {
+        "count": 8,
+        "hitAt1Pct": 100,
+        "hitAt3Pct": 100,
+        "hitAt5Pct": 100,
+        "mrrAt5": 1,
+        "avgLatencyMs": 38.1
+      },
+      "hybrid": {
+        "count": 8,
+        "hitAt1Pct": 100,
+        "hitAt3Pct": 100,
+        "hitAt5Pct": 100,
+        "mrrAt5": 1,
+        "avgLatencyMs": 43.6
+      }
+    },
+    "semantic_paraphrase": {
+      "vector": {
+        "count": 8,
+        "hitAt1Pct": 75,
+        "hitAt3Pct": 87.5,
+        "hitAt5Pct": 87.5,
+        "mrrAt5": 0.813,
+        "avgLatencyMs": 11.9
+      },
+      "fts": {
+        "count": 8,
+        "hitAt1Pct": 37.5,
+        "hitAt3Pct": 62.5,
+        "hitAt5Pct": 62.5,
+        "mrrAt5": 0.479,
+        "avgLatencyMs": 48.9
+      },
+      "hybrid": {
+        "count": 8,
+        "hitAt1Pct": 50,
+        "hitAt3Pct": 75,
+        "hitAt5Pct": 87.5,
+        "mrrAt5": 0.656,
+        "avgLatencyMs": 61.2
+      }
+    }
+  },
+  "hybridMisses": [
+    {
+      "id": "sp-03",
+      "category": "semantic_paraphrase",
+      "question": "Can employees install third-party programs on their office computers without IT sign-off?",
+      "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+      "expectedPages": [
+        13
+      ],
+      "firstHitRank": null,
+      "hitAt1": false,
+      "hitAt3": false,
+      "hitAt5": false,
+      "reciprocalRank": 0,
+      "latencyMs": 103,
+      "topRetrieved": [
+        {
+          "rank": 1,
+          "documentName": "IT-and-Cyber-Security-Policy.pdf",
+          "pageNumber": 7,
+          "rrfScore": 0.03009,
+          "vectorSimilarity": 0.6512,
+          "ftsScore": 1.2564
+        },
+        {
+          "rank": 2,
+          "documentName": "IT-and-Cyber-Security-Policy.pdf",
+          "pageNumber": 7,
+          "rrfScore": 0.0292,
+          "vectorSimilarity": 0.6397,
+          "ftsScore": 1.2147
+        },
+        {
+          "rank": 3,
+          "documentName": "IT-and-Cyber-Security-Policy.pdf",
+          "pageNumber": 6,
+          "rrfScore": 0.02878,
+          "vectorSimilarity": 0.6541,
+          "ftsScore": 1.069
+        },
+        {
+          "rank": 4,
+          "documentName": "21_IT_Policy.pdf",
+          "pageNumber": 17,
+          "rrfScore": 0.02848,
+          "vectorSimilarity": 0.629,
+          "ftsScore": 1.2705
+        },
+        {
+          "rank": 5,
+          "documentName": "IT-and-Cyber-Security-Policy.pdf",
+          "pageNumber": 8,
+          "rrfScore": 0.02778,
+          "vectorSimilarity": 0.6307,
+          "ftsScore": 1.1345
+        }
+      ]
+    }
+  ],
+  "outcomesByMode": {
+    "vector": [
+      {
+        "id": "ec-01",
+        "category": "exact_code",
+        "question": "What is Format No. SMIL/IT/F0003 used for?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          8
+        ],
+        "firstHitRank": null,
+        "hitAt1": false,
+        "hitAt3": false,
+        "hitAt5": false,
+        "reciprocalRank": 0,
+        "latencyMs": 19.2,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 24,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.7003,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 18,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.6962,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 22,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.6902,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 17,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.6823,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 16,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.6806,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "ec-02",
+        "category": "exact_code",
+        "question": "What permission is required under Format No. SMIL/IT/Format-2?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          8
+        ],
+        "firstHitRank": 4,
+        "hitAt1": false,
+        "hitAt3": false,
+        "hitAt5": true,
+        "reciprocalRank": 0.25,
+        "latencyMs": 13.9,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 4,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.7002,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 24,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.686,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 22,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.6826,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 8,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.67,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 18,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.6698,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "ec-03",
+        "category": "exact_code",
+        "question": "What is the date of commencement for Master Policy No. GSLI 600668?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          116
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 11.7,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 116,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.7079,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 51,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.6244,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 29,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.6221,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 115,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.6211,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 114,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.6194,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "ec-04",
+        "category": "exact_code",
+        "question": "Which co-operative society holds Registration Number A-1028 and when was it registered?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          162
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 11.9,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 162,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.706,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 162,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.6208,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 162,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.6166,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 53,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.5689,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 116,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.5636,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "ec-05",
+        "category": "exact_code",
+        "question": "What is the official email address format on the kthmcollege.ac.in domain for faculty and staff?",
+        "expectedDocument": "21_IT_Policy.pdf",
+        "expectedPages": [
+          13
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 11.7,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 13,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.8126,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 13,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.7876,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 24,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.7306,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 14,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.7035,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 10,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.6976,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "ec-06",
+        "category": "exact_code",
+        "question": "Who are the regular doctors listed at the IIMA Dispensary (Extn.4777)?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          118
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 12,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 118,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.7801,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 15,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.6171,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 117,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.6161,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 118,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.6153,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 125,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.5988,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "ec-07",
+        "category": "exact_code",
+        "question": "Which national Act does the CMGI Policy operate in conjunction with regarding workplace sexual harassment?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          59
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 10.5,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 59,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.8733,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 58,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.8015,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 59,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.8,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 61,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.7712,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 68,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.7468,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "ec-08",
+        "category": "exact_code",
+        "question": "What do the committee acronyms SEDC and OEDC stand for in the staff performance evaluation process?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          86
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 11.1,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 86,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.7512,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 170,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.7404,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 171,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.696,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 20,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.6675,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 104,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.6666,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "nf-01",
+        "category": "numeric_fact",
+        "question": "What is the average internet leased line bandwidth provided by BSNL at KTHM College?",
+        "expectedDocument": "21_IT_Policy.pdf",
+        "expectedPages": [
+          3
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 14.2,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 3,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.7603,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 3,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.7198,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 16,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.6503,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 18,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.6444,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 13,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.6442,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "nf-02",
+        "category": "numeric_fact",
+        "question": "What are the minimum password length, maximum password length, and maximum password age for servers at SMIL?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          12
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 12.4,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 12,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.7894,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 22,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.7434,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 18,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.6895,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 17,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.6808,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 14,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.6548,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "nf-03",
+        "category": "numeric_fact",
+        "question": "How much email storage space is allocated per account at SMIL, and whose written approval is needed for extra space?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          17
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 12.6,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 17,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.8621,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 18,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.7473,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 16,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.7361,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 16,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.7263,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 14,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.7019,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "nf-04",
+        "category": "numeric_fact",
+        "question": "What is the maximum cost allowed for a laptop bag before requiring COO approval?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          6
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 11.4,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.7293,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 7,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.7171,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.6804,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 4,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.6776,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 5,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.6589,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "nf-05",
+        "category": "numeric_fact",
+        "question": "What average hardware uptime percentage and onsite support response time are required from the AMC provider?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          20
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 12.1,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 20,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.7274,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 20,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.722,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 20,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.5986,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 19,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.5954,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 21,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.5921,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "nf-06",
+        "category": "numeric_fact",
+        "question": "How many days of Casual Leave are admissible to an employee in a calendar year?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          79
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 10.2,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 79,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.9233,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 80,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.8244,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 80,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.7506,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 79,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.7398,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 78,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.7373,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "nf-07",
+        "category": "numeric_fact",
+        "question": "How many days of Paternity Leave can be granted to an eligible male employee?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          83
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 10,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 83,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.7715,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 84,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.7129,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 83,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.7096,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 81,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.6852,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 70,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.6815,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "nf-08",
+        "category": "numeric_fact",
+        "question": "What is the Group Term Insurance sum insured coverage for Faculty Members and Group A through Group D staff?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          115
+        ],
+        "firstHitRank": 2,
+        "hitAt1": false,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 0.5,
+        "latencyMs": 11,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 110,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.7935,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 115,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.7861,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 114,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.7084,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 114,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.6948,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 115,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.6941,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "sp-01",
+        "category": "semantic_paraphrase",
+        "question": "What happens if an employee resigns or leaves the company without handing back their assigned laptop?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          6
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 11.8,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.7748,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 8,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.7339,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.7161,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.707,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 8,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.698,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "sp-02",
+        "category": "semantic_paraphrase",
+        "question": "Are staff members allowed to bring and connect their own personal laptops for office work?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          6
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 12.7,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.7728,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 7,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.7727,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 7,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.7307,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 3,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.7288,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 8,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.7096,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "sp-03",
+        "category": "semantic_paraphrase",
+        "question": "Can employees install third-party programs on their office computers without IT sign-off?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          13
+        ],
+        "firstHitRank": 2,
+        "hitAt1": false,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 0.5,
+        "latencyMs": 12.8,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 19,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.6635,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 13,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.6613,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 21,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.6589,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.6541,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 7,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.6512,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "sp-04",
+        "category": "semantic_paraphrase",
+        "question": "Can an employee run a side business or take up outside paid work without the Director's consent?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          41
+        ],
+        "firstHitRank": null,
+        "hitAt1": false,
+        "hitAt3": false,
+        "hitAt5": false,
+        "reciprocalRank": 0,
+        "latencyMs": 11.9,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 159,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.6469,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 40,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.6437,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.6426,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 160,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.6377,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 161,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.6287,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "sp-05",
+        "category": "semantic_paraphrase",
+        "question": "When is a patient allowed to claim medical insurance for a procedure that requires staying in the hospital for less than a full day?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          112
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 11.5,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 112,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.765,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 111,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.729,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 112,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.7094,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 112,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.695,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 117,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.6684,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "sp-06",
+        "category": "semantic_paraphrase",
+        "question": "Why should users split their computer's hard drive into separate volumes for the operating system and personal files?",
+        "expectedDocument": "21_IT_Policy.pdf",
+        "expectedPages": [
+          21
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 12.2,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 21,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.6909,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 32,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.6843,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 8,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.6575,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 4,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.646,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 21,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.6425,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "sp-07",
+        "category": "semantic_paraphrase",
+        "question": "Who should students or faculty contact if they notice someone abusing or violating campus computing rules?",
+        "expectedDocument": "21_IT_Policy.pdf",
+        "expectedPages": [
+          11
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 10.1,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 11,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.7578,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 11,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.7464,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 11,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.7286,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 16,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.7014,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 19,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.6878,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "sp-08",
+        "category": "semantic_paraphrase",
+        "question": "Are students or staff permitted to use campus computers or college email accounts to operate a profit-making venture?",
+        "expectedDocument": "21_IT_Policy.pdf",
+        "expectedPages": [
+          8,
+          14
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 12.5,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 14,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.7572,
+            "ftsScore": null
+          },
+          {
+            "rank": 2,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 14,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.7051,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 9,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.6928,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 24,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.6887,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 8,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.6856,
+            "ftsScore": null
+          }
+        ]
+      }
+    ],
+    "fts": [
+      {
+        "id": "ec-01",
+        "category": "exact_code",
+        "question": "What is Format No. SMIL/IT/F0003 used for?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          8
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 3.2,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 8,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 1.5199
+          }
+        ]
+      },
+      {
+        "id": "ec-02",
+        "category": "exact_code",
+        "question": "What permission is required under Format No. SMIL/IT/Format-2?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          8
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 2,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 8,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 0.9616
+          }
+        ]
+      },
+      {
+        "id": "ec-03",
+        "category": "exact_code",
+        "question": "What is the date of commencement for Master Policy No. GSLI 600668?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          116
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 129.1,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 116,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 2.5076
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 108,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 1.4156
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 116,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 1.3131
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 106,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 1.2791
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 196,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 1.0473
+          }
+        ]
+      },
+      {
+        "id": "ec-04",
+        "category": "exact_code",
+        "question": "Which co-operative society holds Registration Number A-1028 and when was it registered?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          162
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 1.9,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 162,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 2.8578
+          }
+        ]
+      },
+      {
+        "id": "ec-05",
+        "category": "exact_code",
+        "question": "What is the official email address format on the kthmcollege.ac.in domain for faculty and staff?",
+        "expectedDocument": "21_IT_Policy.pdf",
+        "expectedPages": [
+          13
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 24.3,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 13,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 1.9245
+          },
+          {
+            "rank": 2,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 23,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 1.7927
+          },
+          {
+            "rank": 3,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 23,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 1.6025
+          },
+          {
+            "rank": 4,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 13,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 1.5614
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 126,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 1.4556
+          }
+        ]
+      },
+      {
+        "id": "ec-06",
+        "category": "exact_code",
+        "question": "Who are the regular doctors listed at the IIMA Dispensary (Extn.4777)?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          118
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 10.1,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 118,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 1.8922
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 123,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 1.0997
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 121,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 0.9886
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 125,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 0.9886
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 117,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 0.979
+          }
+        ]
+      },
+      {
+        "id": "ec-07",
+        "category": "exact_code",
+        "question": "Which national Act does the CMGI Policy operate in conjunction with regarding workplace sexual harassment?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          59
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 130.2,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 59,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 3.1923
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 59,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 2.2269
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 68,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 2.2201
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 69,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 1.996
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 69,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 1.9045
+          }
+        ]
+      },
+      {
+        "id": "ec-08",
+        "category": "exact_code",
+        "question": "What do the committee acronyms SEDC and OEDC stand for in the staff performance evaluation process?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          86
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 20.5,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 86,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 2.3544
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 170,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 1.79
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 170,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 1.7725
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 171,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 1.6413
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 171,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 1.6238
+          }
+        ]
+      },
+      {
+        "id": "nf-01",
+        "category": "numeric_fact",
+        "question": "What is the average internet leased line bandwidth provided by BSNL at KTHM College?",
+        "expectedDocument": "21_IT_Policy.pdf",
+        "expectedPages": [
+          3
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 31,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 3,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 3.9596
+          },
+          {
+            "rank": 2,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 3,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 3.6628
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 12,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 1.5381
+          },
+          {
+            "rank": 4,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 17,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 1.4637
+          },
+          {
+            "rank": 5,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 18,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 1.3979
+          }
+        ]
+      },
+      {
+        "id": "nf-02",
+        "category": "numeric_fact",
+        "question": "What are the minimum password length, maximum password length, and maximum password age for servers at SMIL?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          12
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 11.8,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 12,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 2.5128
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 24,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 1.3007
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 22,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 1.2053
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 136,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 1.1309
+          },
+          {
+            "rank": 5,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 13,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 1.0134
+          }
+        ]
+      },
+      {
+        "id": "nf-03",
+        "category": "numeric_fact",
+        "question": "How much email storage space is allocated per account at SMIL, and whose written approval is needed for extra space?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          17
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 30.7,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 17,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 2.6491
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 17,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 2.2961
+          },
+          {
+            "rank": 3,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 14,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 2.064
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 18,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 1.6586
+          },
+          {
+            "rank": 5,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 4,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 1.6447
+          }
+        ]
+      },
+      {
+        "id": "nf-04",
+        "category": "numeric_fact",
+        "question": "What is the maximum cost allowed for a laptop bag before requiring COO approval?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          6
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 43.6,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 3.1696
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 2.7739
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 7,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 2.0526
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 5,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 2.0071
+          },
+          {
+            "rank": 5,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 4,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 1.799
+          }
+        ]
+      },
+      {
+        "id": "nf-05",
+        "category": "numeric_fact",
+        "question": "What average hardware uptime percentage and onsite support response time are required from the AMC provider?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          20
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 49.6,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 20,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 4.7463
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 20,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 2.5402
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 7,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 1.8471
+          },
+          {
+            "rank": 4,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 16,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 1.6781
+          },
+          {
+            "rank": 5,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 18,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 1.4419
+          }
+        ]
+      },
+      {
+        "id": "nf-06",
+        "category": "numeric_fact",
+        "question": "How many days of Casual Leave are admissible to an employee in a calendar year?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          79
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 50.7,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 79,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 2.5423
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 80,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 2.5423
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 79,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 2.4867
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 80,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 2.2101
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 81,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 1.8705
+          }
+        ]
+      },
+      {
+        "id": "nf-07",
+        "category": "numeric_fact",
+        "question": "How many days of Paternity Leave can be granted to an eligible male employee?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          83
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 41.7,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 83,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 2.7941
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 7,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 1.762
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 84,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 1.5723
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 81,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 1.5501
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 82,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 1.5246
+          }
+        ]
+      },
+      {
+        "id": "nf-08",
+        "category": "numeric_fact",
+        "question": "What is the Group Term Insurance sum insured coverage for Faculty Members and Group A through Group D staff?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          115
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 45.9,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 115,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 2.8478
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 110,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 2.7633
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 114,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 2.6677
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 115,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 2.5908
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 114,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 2.3255
+          }
+        ]
+      },
+      {
+        "id": "sp-01",
+        "category": "semantic_paraphrase",
+        "question": "What happens if an employee resigns or leaves the company without handing back their assigned laptop?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          6
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 44.9,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 2.3
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 2.2918
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 1.9224
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 7,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 1.723
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 131,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 1.4695
+          }
+        ]
+      },
+      {
+        "id": "sp-02",
+        "category": "semantic_paraphrase",
+        "question": "Are staff members allowed to bring and connect their own personal laptops for office work?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          6
+        ],
+        "firstHitRank": null,
+        "hitAt1": false,
+        "hitAt3": false,
+        "hitAt5": false,
+        "reciprocalRank": 0,
+        "latencyMs": 69.3,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 24,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 1.7679
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 133,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 1.6977
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 17,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 1.6414
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 71,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 1.4331
+          },
+          {
+            "rank": 5,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 24,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 1.4256
+          }
+        ]
+      },
+      {
+        "id": "sp-03",
+        "category": "semantic_paraphrase",
+        "question": "Can employees install third-party programs on their office computers without IT sign-off?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          13
+        ],
+        "firstHitRank": null,
+        "hitAt1": false,
+        "hitAt3": false,
+        "hitAt5": false,
+        "reciprocalRank": 0,
+        "latencyMs": 73.6,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 111,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 1.7733
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 78,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 1.4041
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 66,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 1.3814
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 177,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 1.3319
+          },
+          {
+            "rank": 5,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 30,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 1.2711
+          }
+        ]
+      },
+      {
+        "id": "sp-04",
+        "category": "semantic_paraphrase",
+        "question": "Can an employee run a side business or take up outside paid work without the Director's consent?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          41
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 75.4,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 41,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 1.5887
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 57,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 1.4083
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 176,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 1.397
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 57,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 1.3756
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 165,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 1.3692
+          }
+        ]
+      },
+      {
+        "id": "sp-05",
+        "category": "semantic_paraphrase",
+        "question": "When is a patient allowed to claim medical insurance for a procedure that requires staying in the hospital for less than a full day?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          112
+        ],
+        "firstHitRank": 3,
+        "hitAt1": false,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 0.3333333333333333,
+        "latencyMs": 33.8,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 111,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 2.462
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 129,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 2.2294
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 112,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 2.1189
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 112,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 2.0627
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 117,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 2.0554
+          }
+        ]
+      },
+      {
+        "id": "sp-06",
+        "category": "semantic_paraphrase",
+        "question": "Why should users split their computer's hard drive into separate volumes for the operating system and personal files?",
+        "expectedDocument": "21_IT_Policy.pdf",
+        "expectedPages": [
+          21
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 33.6,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 21,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 2.9627
+          },
+          {
+            "rank": 2,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 21,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 2.463
+          },
+          {
+            "rank": 3,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 4,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 1.9885
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 7,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 1.6871
+          },
+          {
+            "rank": 5,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 20,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 1.5382
+          }
+        ]
+      },
+      {
+        "id": "sp-07",
+        "category": "semantic_paraphrase",
+        "question": "Who should students or faculty contact if they notice someone abusing or violating campus computing rules?",
+        "expectedDocument": "21_IT_Policy.pdf",
+        "expectedPages": [
+          11
+        ],
+        "firstHitRank": null,
+        "hitAt1": false,
+        "hitAt3": false,
+        "hitAt5": false,
+        "reciprocalRank": 0,
+        "latencyMs": 23,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 23,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 1.7665
+          },
+          {
+            "rank": 2,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 32,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 1.3683
+          },
+          {
+            "rank": 3,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 5,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 1.3404
+          },
+          {
+            "rank": 4,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 23,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 1.3323
+          },
+          {
+            "rank": 5,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 24,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 1.3244
+          }
+        ]
+      },
+      {
+        "id": "sp-08",
+        "category": "semantic_paraphrase",
+        "question": "Are students or staff permitted to use campus computers or college email accounts to operate a profit-making venture?",
+        "expectedDocument": "21_IT_Policy.pdf",
+        "expectedPages": [
+          8,
+          14
+        ],
+        "firstHitRank": 2,
+        "hitAt1": false,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 0.5,
+        "latencyMs": 37.5,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 27,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": null,
+            "ftsScore": 2.0663
+          },
+          {
+            "rank": 2,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 14,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": null,
+            "ftsScore": 1.9601
+          },
+          {
+            "rank": 3,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 30,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": null,
+            "ftsScore": 1.9125
+          },
+          {
+            "rank": 4,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 3,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": null,
+            "ftsScore": 1.8715
+          },
+          {
+            "rank": 5,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 32,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": null,
+            "ftsScore": 1.845
+          }
+        ]
+      }
+    ],
+    "hybrid": [
+      {
+        "id": "ec-01",
+        "category": "exact_code",
+        "question": "What is Format No. SMIL/IT/F0003 used for?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          8
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 21.2,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 8,
+            "rrfScore": 0.02955,
+            "vectorSimilarity": 0.6248,
+            "ftsScore": 1.5199
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 24,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.7003,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 18,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.6962,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 22,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.6902,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 17,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.6823,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "ec-02",
+        "category": "exact_code",
+        "question": "What permission is required under Format No. SMIL/IT/Format-2?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          8
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 12.4,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 8,
+            "rrfScore": 0.03202,
+            "vectorSimilarity": 0.67,
+            "ftsScore": 0.9616
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 4,
+            "rrfScore": 0.01639,
+            "vectorSimilarity": 0.7002,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 24,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.686,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 22,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.6826,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 18,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.6698,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "ec-03",
+        "category": "exact_code",
+        "question": "What is the date of commencement for Master Policy No. GSLI 600668?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          116
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 125.4,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 116,
+            "rrfScore": 0.03279,
+            "vectorSimilarity": 0.7079,
+            "ftsScore": 2.5076
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 116,
+            "rrfScore": 0.0308,
+            "vectorSimilarity": 0.6165,
+            "ftsScore": 1.3131
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 51,
+            "rrfScore": 0.02832,
+            "vectorSimilarity": 0.6244,
+            "ftsScore": 0.736
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 108,
+            "rrfScore": 0.02818,
+            "vectorSimilarity": 0.5864,
+            "ftsScore": 1.4156
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 106,
+            "rrfScore": 0.02813,
+            "vectorSimilarity": 0.5885,
+            "ftsScore": 1.2791
+          }
+        ]
+      },
+      {
+        "id": "ec-04",
+        "category": "exact_code",
+        "question": "Which co-operative society holds Registration Number A-1028 and when was it registered?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          162
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 11.2,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 162,
+            "rrfScore": 0.03279,
+            "vectorSimilarity": 0.706,
+            "ftsScore": 2.8578
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 162,
+            "rrfScore": 0.01613,
+            "vectorSimilarity": 0.6208,
+            "ftsScore": null
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 162,
+            "rrfScore": 0.01587,
+            "vectorSimilarity": 0.6166,
+            "ftsScore": null
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 53,
+            "rrfScore": 0.01563,
+            "vectorSimilarity": 0.5689,
+            "ftsScore": null
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 116,
+            "rrfScore": 0.01538,
+            "vectorSimilarity": 0.5636,
+            "ftsScore": null
+          }
+        ]
+      },
+      {
+        "id": "ec-05",
+        "category": "exact_code",
+        "question": "What is the official email address format on the kthmcollege.ac.in domain for faculty and staff?",
+        "expectedDocument": "21_IT_Policy.pdf",
+        "expectedPages": [
+          13
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 25.9,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 13,
+            "rrfScore": 0.03252,
+            "vectorSimilarity": 0.7876,
+            "ftsScore": 1.9245
+          },
+          {
+            "rank": 2,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 13,
+            "rrfScore": 0.03202,
+            "vectorSimilarity": 0.8126,
+            "ftsScore": 1.5614
+          },
+          {
+            "rank": 3,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 23,
+            "rrfScore": 0.03128,
+            "vectorSimilarity": 0.6926,
+            "ftsScore": 1.7927
+          },
+          {
+            "rank": 4,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 14,
+            "rrfScore": 0.02991,
+            "vectorSimilarity": 0.7035,
+            "ftsScore": 1.1126
+          },
+          {
+            "rank": 5,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 13,
+            "rrfScore": 0.02963,
+            "vectorSimilarity": 0.666,
+            "ftsScore": 1.3428
+          }
+        ]
+      },
+      {
+        "id": "ec-06",
+        "category": "exact_code",
+        "question": "Who are the regular doctors listed at the IIMA Dispensary (Extn.4777)?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          118
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 12.7,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 118,
+            "rrfScore": 0.03279,
+            "vectorSimilarity": 0.7801,
+            "ftsScore": 1.8922
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 117,
+            "rrfScore": 0.03126,
+            "vectorSimilarity": 0.6161,
+            "ftsScore": 0.979
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 125,
+            "rrfScore": 0.03101,
+            "vectorSimilarity": 0.5988,
+            "ftsScore": 0.9886
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 123,
+            "rrfScore": 0.02912,
+            "vectorSimilarity": 0.5515,
+            "ftsScore": 1.0997
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 121,
+            "rrfScore": 0.02837,
+            "vectorSimilarity": 0.5425,
+            "ftsScore": 0.9886
+          }
+        ]
+      },
+      {
+        "id": "ec-07",
+        "category": "exact_code",
+        "question": "Which national Act does the CMGI Policy operate in conjunction with regarding workplace sexual harassment?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          59
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 123.9,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 59,
+            "rrfScore": 0.03279,
+            "vectorSimilarity": 0.8733,
+            "ftsScore": 3.1923
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 58,
+            "rrfScore": 0.03083,
+            "vectorSimilarity": 0.8015,
+            "ftsScore": 1.7663
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 69,
+            "rrfScore": 0.03054,
+            "vectorSimilarity": 0.7465,
+            "ftsScore": 1.9045
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 68,
+            "rrfScore": 0.03054,
+            "vectorSimilarity": 0.7468,
+            "ftsScore": 1.8298
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 68,
+            "rrfScore": 0.03037,
+            "vectorSimilarity": 0.7192,
+            "ftsScore": 2.2201
+          }
+        ]
+      },
+      {
+        "id": "ec-08",
+        "category": "exact_code",
+        "question": "What do the committee acronyms SEDC and OEDC stand for in the staff performance evaluation process?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          86
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 21.8,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 86,
+            "rrfScore": 0.03279,
+            "vectorSimilarity": 0.7512,
+            "ftsScore": 2.3544
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 170,
+            "rrfScore": 0.03226,
+            "vectorSimilarity": 0.7404,
+            "ftsScore": 1.79
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 171,
+            "rrfScore": 0.0315,
+            "vectorSimilarity": 0.696,
+            "ftsScore": 1.6413
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 105,
+            "rrfScore": 0.0303,
+            "vectorSimilarity": 0.659,
+            "ftsScore": 1.4965
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 170,
+            "rrfScore": 0.03016,
+            "vectorSimilarity": 0.6485,
+            "ftsScore": 1.7725
+          }
+        ]
+      },
+      {
+        "id": "nf-01",
+        "category": "numeric_fact",
+        "question": "What is the average internet leased line bandwidth provided by BSNL at KTHM College?",
+        "expectedDocument": "21_IT_Policy.pdf",
+        "expectedPages": [
+          3
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 26.2,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 3,
+            "rrfScore": 0.03279,
+            "vectorSimilarity": 0.7603,
+            "ftsScore": 3.9596
+          },
+          {
+            "rank": 2,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 3,
+            "rrfScore": 0.03226,
+            "vectorSimilarity": 0.7198,
+            "ftsScore": 3.6628
+          },
+          {
+            "rank": 3,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 16,
+            "rrfScore": 0.03058,
+            "vectorSimilarity": 0.6503,
+            "ftsScore": 1.2678
+          },
+          {
+            "rank": 4,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 18,
+            "rrfScore": 0.03031,
+            "vectorSimilarity": 0.6421,
+            "ftsScore": 1.3979
+          },
+          {
+            "rank": 5,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 17,
+            "rrfScore": 0.02914,
+            "vectorSimilarity": 0.626,
+            "ftsScore": 1.4637
+          }
+        ]
+      },
+      {
+        "id": "nf-02",
+        "category": "numeric_fact",
+        "question": "What are the minimum password length, maximum password length, and maximum password age for servers at SMIL?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          12
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 14.3,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 12,
+            "rrfScore": 0.03279,
+            "vectorSimilarity": 0.7894,
+            "ftsScore": 2.5128
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 22,
+            "rrfScore": 0.032,
+            "vectorSimilarity": 0.7434,
+            "ftsScore": 1.2053
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 24,
+            "rrfScore": 0.03128,
+            "vectorSimilarity": 0.6511,
+            "ftsScore": 1.3007
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 18,
+            "rrfScore": 0.02957,
+            "vectorSimilarity": 0.6895,
+            "ftsScore": 0.8266
+          },
+          {
+            "rank": 5,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 25,
+            "rrfScore": 0.02867,
+            "vectorSimilarity": 0.5996,
+            "ftsScore": 1.0104
+          }
+        ]
+      },
+      {
+        "id": "nf-03",
+        "category": "numeric_fact",
+        "question": "How much email storage space is allocated per account at SMIL, and whose written approval is needed for extra space?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          17
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 32.5,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 17,
+            "rrfScore": 0.03279,
+            "vectorSimilarity": 0.8621,
+            "ftsScore": 2.6491
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 18,
+            "rrfScore": 0.03175,
+            "vectorSimilarity": 0.7473,
+            "ftsScore": 1.6586
+          },
+          {
+            "rank": 3,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 14,
+            "rrfScore": 0.03126,
+            "vectorSimilarity": 0.7019,
+            "ftsScore": 2.064
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 17,
+            "rrfScore": 0.03083,
+            "vectorSimilarity": 0.6718,
+            "ftsScore": 2.2961
+          },
+          {
+            "rank": 5,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 32,
+            "rrfScore": 0.03008,
+            "vectorSimilarity": 0.6829,
+            "ftsScore": 1.5859
+          }
+        ]
+      },
+      {
+        "id": "nf-04",
+        "category": "numeric_fact",
+        "question": "What is the maximum cost allowed for a laptop bag before requiring COO approval?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          6
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 43.6,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.03252,
+            "vectorSimilarity": 0.7293,
+            "ftsScore": 2.7739
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.03227,
+            "vectorSimilarity": 0.6804,
+            "ftsScore": 3.1696
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 7,
+            "rrfScore": 0.032,
+            "vectorSimilarity": 0.7171,
+            "ftsScore": 2.0526
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 5,
+            "rrfScore": 0.03101,
+            "vectorSimilarity": 0.6589,
+            "ftsScore": 2.0071
+          },
+          {
+            "rank": 5,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 4,
+            "rrfScore": 0.03101,
+            "vectorSimilarity": 0.6776,
+            "ftsScore": 1.799
+          }
+        ]
+      },
+      {
+        "id": "nf-05",
+        "category": "numeric_fact",
+        "question": "What average hardware uptime percentage and onsite support response time are required from the AMC provider?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          20
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 54.6,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 20,
+            "rrfScore": 0.03279,
+            "vectorSimilarity": 0.7274,
+            "ftsScore": 4.7463
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 20,
+            "rrfScore": 0.03226,
+            "vectorSimilarity": 0.722,
+            "ftsScore": 2.5402
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 5,
+            "rrfScore": 0.02879,
+            "vectorSimilarity": 0.5818,
+            "ftsScore": 1.3195
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 7,
+            "rrfScore": 0.02859,
+            "vectorSimilarity": 0.585,
+            "ftsScore": 1.2255
+          },
+          {
+            "rank": 5,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 14,
+            "rrfScore": 0.02692,
+            "vectorSimilarity": 0.5892,
+            "ftsScore": 0.9845
+          }
+        ]
+      },
+      {
+        "id": "nf-06",
+        "category": "numeric_fact",
+        "question": "How many days of Casual Leave are admissible to an employee in a calendar year?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          79
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 60.5,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 79,
+            "rrfScore": 0.03227,
+            "vectorSimilarity": 0.9233,
+            "ftsScore": 2.4867
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 80,
+            "rrfScore": 0.03226,
+            "vectorSimilarity": 0.8244,
+            "ftsScore": 2.5423
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 79,
+            "rrfScore": 0.03202,
+            "vectorSimilarity": 0.7398,
+            "ftsScore": 2.5423
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 80,
+            "rrfScore": 0.0315,
+            "vectorSimilarity": 0.7506,
+            "ftsScore": 2.2101
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 131,
+            "rrfScore": 0.02986,
+            "vectorSimilarity": 0.7303,
+            "ftsScore": 1.8028
+          }
+        ]
+      },
+      {
+        "id": "nf-07",
+        "category": "numeric_fact",
+        "question": "How many days of Paternity Leave can be granted to an eligible male employee?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          83
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 53,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 83,
+            "rrfScore": 0.03279,
+            "vectorSimilarity": 0.7715,
+            "ftsScore": 2.7941
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 84,
+            "rrfScore": 0.032,
+            "vectorSimilarity": 0.7129,
+            "ftsScore": 1.5723
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 81,
+            "rrfScore": 0.03125,
+            "vectorSimilarity": 0.6852,
+            "ftsScore": 1.5501
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 83,
+            "rrfScore": 0.03102,
+            "vectorSimilarity": 0.7096,
+            "ftsScore": 1.5103
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 138,
+            "rrfScore": 0.02822,
+            "vectorSimilarity": 0.6641,
+            "ftsScore": 1.4095
+          }
+        ]
+      },
+      {
+        "id": "nf-08",
+        "category": "numeric_fact",
+        "question": "What is the Group Term Insurance sum insured coverage for Faculty Members and Group A through Group D staff?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          115
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 64.3,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 115,
+            "rrfScore": 0.03252,
+            "vectorSimilarity": 0.7861,
+            "ftsScore": 2.8478
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 110,
+            "rrfScore": 0.03252,
+            "vectorSimilarity": 0.7935,
+            "ftsScore": 2.7633
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 114,
+            "rrfScore": 0.03175,
+            "vectorSimilarity": 0.7084,
+            "ftsScore": 2.6677
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 115,
+            "rrfScore": 0.03101,
+            "vectorSimilarity": 0.6941,
+            "ftsScore": 2.5908
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 114,
+            "rrfScore": 0.03055,
+            "vectorSimilarity": 0.6948,
+            "ftsScore": 2.0341
+          }
+        ]
+      },
+      {
+        "id": "sp-01",
+        "category": "semantic_paraphrase",
+        "question": "What happens if an employee resigns or leaves the company without handing back their assigned laptop?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          6
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 59.8,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.03279,
+            "vectorSimilarity": 0.7748,
+            "ftsScore": 2.3
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.03175,
+            "vectorSimilarity": 0.707,
+            "ftsScore": 2.2918
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.03175,
+            "vectorSimilarity": 0.7161,
+            "ftsScore": 1.9224
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 7,
+            "rrfScore": 0.02942,
+            "vectorSimilarity": 0.6674,
+            "ftsScore": 1.3251
+          },
+          {
+            "rank": 5,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 7,
+            "rrfScore": 0.02686,
+            "vectorSimilarity": 0.6175,
+            "ftsScore": 1.723
+          }
+        ]
+      },
+      {
+        "id": "sp-02",
+        "category": "semantic_paraphrase",
+        "question": "Are staff members allowed to bring and connect their own personal laptops for office work?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          6
+        ],
+        "firstHitRank": 4,
+        "hitAt1": false,
+        "hitAt3": false,
+        "hitAt5": true,
+        "reciprocalRank": 0.25,
+        "latencyMs": 93.5,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 8,
+            "rrfScore": 0.02988,
+            "vectorSimilarity": 0.7096,
+            "ftsScore": 1.333
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 8,
+            "rrfScore": 0.02986,
+            "vectorSimilarity": 0.7018,
+            "ftsScore": 1.4237
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 7,
+            "rrfScore": 0.02985,
+            "vectorSimilarity": 0.7031,
+            "ftsScore": 1.4221
+          },
+          {
+            "rank": 4,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.02973,
+            "vectorSimilarity": 0.7728,
+            "ftsScore": 1.204
+          },
+          {
+            "rank": 5,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 16,
+            "rrfScore": 0.02727,
+            "vectorSimilarity": 0.6982,
+            "ftsScore": 1.175
+          }
+        ]
+      },
+      {
+        "id": "sp-03",
+        "category": "semantic_paraphrase",
+        "question": "Can employees install third-party programs on their office computers without IT sign-off?",
+        "expectedDocument": "IT-and-Cyber-Security-Policy.pdf",
+        "expectedPages": [
+          13
+        ],
+        "firstHitRank": null,
+        "hitAt1": false,
+        "hitAt3": false,
+        "hitAt5": false,
+        "reciprocalRank": 0,
+        "latencyMs": 103,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 7,
+            "rrfScore": 0.03009,
+            "vectorSimilarity": 0.6512,
+            "ftsScore": 1.2564
+          },
+          {
+            "rank": 2,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 7,
+            "rrfScore": 0.0292,
+            "vectorSimilarity": 0.6397,
+            "ftsScore": 1.2147
+          },
+          {
+            "rank": 3,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 6,
+            "rrfScore": 0.02878,
+            "vectorSimilarity": 0.6541,
+            "ftsScore": 1.069
+          },
+          {
+            "rank": 4,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 17,
+            "rrfScore": 0.02848,
+            "vectorSimilarity": 0.629,
+            "ftsScore": 1.2705
+          },
+          {
+            "rank": 5,
+            "documentName": "IT-and-Cyber-Security-Policy.pdf",
+            "pageNumber": 8,
+            "rrfScore": 0.02778,
+            "vectorSimilarity": 0.6307,
+            "ftsScore": 1.1345
+          }
+        ]
+      },
+      {
+        "id": "sp-04",
+        "category": "semantic_paraphrase",
+        "question": "Can an employee run a side business or take up outside paid work without the Director's consent?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          41
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 98.1,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 41,
+            "rrfScore": 0.02921,
+            "vectorSimilarity": 0.616,
+            "ftsScore": 1.5887
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 160,
+            "rrfScore": 0.02778,
+            "vectorSimilarity": 0.6245,
+            "ftsScore": 1.2161
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 41,
+            "rrfScore": 0.0275,
+            "vectorSimilarity": 0.6122,
+            "ftsScore": 1.3095
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 40,
+            "rrfScore": 0.02749,
+            "vectorSimilarity": 0.6437,
+            "ftsScore": 1.0084
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 58,
+            "rrfScore": 0.02633,
+            "vectorSimilarity": 0.6257,
+            "ftsScore": 1.0498
+          }
+        ]
+      },
+      {
+        "id": "sp-05",
+        "category": "semantic_paraphrase",
+        "question": "When is a patient allowed to claim medical insurance for a procedure that requires staying in the hospital for less than a full day?",
+        "expectedDocument": "HR Policy Manual 2023 (8).pdf",
+        "expectedPages": [
+          112
+        ],
+        "firstHitRank": 2,
+        "hitAt1": false,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 0.5,
+        "latencyMs": 35.2,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 111,
+            "rrfScore": 0.03252,
+            "vectorSimilarity": 0.729,
+            "ftsScore": 2.462
+          },
+          {
+            "rank": 2,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 112,
+            "rrfScore": 0.03227,
+            "vectorSimilarity": 0.765,
+            "ftsScore": 2.1189
+          },
+          {
+            "rank": 3,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 112,
+            "rrfScore": 0.03125,
+            "vectorSimilarity": 0.695,
+            "ftsScore": 2.0627
+          },
+          {
+            "rank": 4,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 117,
+            "rrfScore": 0.03077,
+            "vectorSimilarity": 0.6684,
+            "ftsScore": 2.0554
+          },
+          {
+            "rank": 5,
+            "documentName": "HR Policy Manual 2023 (8).pdf",
+            "pageNumber": 112,
+            "rrfScore": 0.03058,
+            "vectorSimilarity": 0.7094,
+            "ftsScore": 1.6794
+          }
+        ]
+      },
+      {
+        "id": "sp-06",
+        "category": "semantic_paraphrase",
+        "question": "Why should users split their computer's hard drive into separate volumes for the operating system and personal files?",
+        "expectedDocument": "21_IT_Policy.pdf",
+        "expectedPages": [
+          21
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 36.7,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 21,
+            "rrfScore": 0.03279,
+            "vectorSimilarity": 0.6909,
+            "ftsScore": 2.9627
+          },
+          {
+            "rank": 2,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 21,
+            "rrfScore": 0.03151,
+            "vectorSimilarity": 0.6425,
+            "ftsScore": 2.463
+          },
+          {
+            "rank": 3,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 4,
+            "rrfScore": 0.0315,
+            "vectorSimilarity": 0.646,
+            "ftsScore": 1.9885
+          },
+          {
+            "rank": 4,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 32,
+            "rrfScore": 0.03128,
+            "vectorSimilarity": 0.6843,
+            "ftsScore": 1.517
+          },
+          {
+            "rank": 5,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 20,
+            "rrfScore": 0.02967,
+            "vectorSimilarity": 0.6176,
+            "ftsScore": 1.5382
+          }
+        ]
+      },
+      {
+        "id": "sp-07",
+        "category": "semantic_paraphrase",
+        "question": "Who should students or faculty contact if they notice someone abusing or violating campus computing rules?",
+        "expectedDocument": "21_IT_Policy.pdf",
+        "expectedPages": [
+          11
+        ],
+        "firstHitRank": 2,
+        "hitAt1": false,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 0.5,
+        "latencyMs": 25.5,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 5,
+            "rrfScore": 0.03102,
+            "vectorSimilarity": 0.6835,
+            "ftsScore": 1.3404
+          },
+          {
+            "rank": 2,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 11,
+            "rrfScore": 0.03089,
+            "vectorSimilarity": 0.7578,
+            "ftsScore": 1.1834
+          },
+          {
+            "rank": 3,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 8,
+            "rrfScore": 0.02963,
+            "vectorSimilarity": 0.6819,
+            "ftsScore": 1.2422
+          },
+          {
+            "rank": 4,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 27,
+            "rrfScore": 0.02837,
+            "vectorSimilarity": 0.6792,
+            "ftsScore": 1.1707
+          },
+          {
+            "rank": 5,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 23,
+            "rrfScore": 0.0276,
+            "vectorSimilarity": 0.6789,
+            "ftsScore": 1.1184
+          }
+        ]
+      },
+      {
+        "id": "sp-08",
+        "category": "semantic_paraphrase",
+        "question": "Are students or staff permitted to use campus computers or college email accounts to operate a profit-making venture?",
+        "expectedDocument": "21_IT_Policy.pdf",
+        "expectedPages": [
+          8,
+          14
+        ],
+        "firstHitRank": 1,
+        "hitAt1": true,
+        "hitAt3": true,
+        "hitAt5": true,
+        "reciprocalRank": 1,
+        "latencyMs": 37.6,
+        "topRetrieved": [
+          {
+            "rank": 1,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 14,
+            "rrfScore": 0.03252,
+            "vectorSimilarity": 0.7572,
+            "ftsScore": 1.9601
+          },
+          {
+            "rank": 2,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 13,
+            "rrfScore": 0.02831,
+            "vectorSimilarity": 0.6613,
+            "ftsScore": 1.8393
+          },
+          {
+            "rank": 3,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 8,
+            "rrfScore": 0.02804,
+            "vectorSimilarity": 0.6856,
+            "ftsScore": 1.4307
+          },
+          {
+            "rank": 4,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 8,
+            "rrfScore": 0.02797,
+            "vectorSimilarity": 0.672,
+            "ftsScore": 1.674
+          },
+          {
+            "rank": 5,
+            "documentName": "21_IT_Policy.pdf",
+            "pageNumber": 13,
+            "rrfScore": 0.02783,
+            "vectorSimilarity": 0.6741,
+            "ftsScore": 1.4857
+          }
+        ]
+      }
+    ]
+  }
+}
