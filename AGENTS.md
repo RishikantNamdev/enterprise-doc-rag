@@ -8,25 +8,23 @@
 - **Backend**: Node.js + Express + TypeScript (`tsx`), `pg`, `multer`, `pdfjs-dist`, `zod`, `cors`, `dotenv`.
 - **Frontend**: Vite + React + TypeScript + Tailwind CSS v4 (`@tailwindcss/vite`), `zod`.
 
-## Strict Folder Ownership
-- **LOCKED (never edit without explicit user approval)**:
-  - `/shared/`
+## Folder Ownership & Branching (Solo Full-Stack Execution)
+- **LOCKED (never edit without explicit user approval in the prompt)**:
+  - `/shared/` (including `shared/src/contracts.ts`)
   - `/backend/src/db/init.sql`
-- **Rishikant** owns exclusively:
+- **Solo Developer (Rishikant)** works on the `dev` branch and may edit:
   - `/backend/src/rag/`
-  - `/scripts/`
-- **Rajat** owns exclusively:
   - `/backend/src/api/`
   - `/backend/src/db/` (excluding the locked `init.sql`)
-- **Prince** owns exclusively:
   - `/frontend/`
+  - `/scripts/`
 
-Do not modify files outside your assigned ownership boundary.
+Do not modify locked files without explicit user approval in the prompt.
 
 ## Mandatory Engineering Rules
 1. **Shared Contracts**: Always import API request/response schemas and TypeScript types from `@rag/shared`. Never duplicate or invent contract types or field names.
 2. **Zod Validation**: Validate all Express request inputs and API outputs using the Zod schemas from `@rag/shared`.
-3. **Gemini SDK**: Always use `@google/genai` (never the legacy `@google/generative-ai` package).
+3. **Gemini SDK & Model**: Always use `@google/genai` with `gemini-4-hydrogen` (never the legacy `@google/generative-ai` package or deprecated `gemini-2.5-*`/`2.0-*`/`1.5-*` models).
 4. **Embedding Configuration**:
    - Model: `Xenova/bge-small-en-v1.5` (384 dimensions).
    - Extraction options: `{ pooling: "cls", normalize: true }`.
@@ -34,4 +32,4 @@ Do not modify files outside your assigned ownership boundary.
 5. **Hybrid Retrieval & Citations**:
    - Use disjunctive (`OR`) `to_tsquery` for full-text search alongside `<=>` cosine distance on `vector(384)`.
    - Map LLM citations deterministically from DB records via `[CHUNK_N]` IDs.
-6. **Verification**: Always run `npm run typecheck` before finishing any task.
+6. **Verification**: Always run `npm run typecheck` from the repo root before finishing any task.
