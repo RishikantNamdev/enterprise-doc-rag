@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import type { DocumentRecord } from "@rag/shared";
+import { ChatWorkspace } from "./components/ChatWorkspace.tsx";
 import { DocumentList } from "./components/DocumentList.tsx";
 import { DocumentUpload } from "./components/DocumentUpload.tsx";
 import {
@@ -13,93 +14,6 @@ type HealthState = "checking" | "online" | "offline";
 
 const POLL_INTERVAL_MS = 1500;
 
-interface ChatWorkspaceSlotProps {
-  documents: DocumentRecord[];
-  readyCount: number;
-}
-
-function ChatWorkspaceSlot({ documents, readyCount }: ChatWorkspaceSlotProps) {
-  const readyChunks = useMemo(
-    () =>
-      documents.reduce(
-        (sum, doc) => (doc.status === "ready" ? sum + doc.chunkCount : sum),
-        0
-      ),
-    [documents]
-  );
-
-  const readinessCopy =
-    readyCount > 0
-      ? `${readyCount} ${readyCount === 1 ? "document" : "documents"} indexed (${readyChunks.toLocaleString()} chunks) — Chat interface coming in Task 7B`
-      : "Upload a PDF on the left to begin";
-
-  return (
-    <main className="flex-1 flex flex-col min-w-0 bg-slate-50">
-      <header className="flex h-14 shrink-0 items-center justify-between border-b border-slate-200 bg-white px-6">
-        <div className="min-w-0">
-          <h2 className="text-sm font-semibold text-slate-900">
-            Grounded Q&amp;A Workspace
-          </h2>
-          <p className="truncate text-xs text-slate-500 tabular-nums">
-            {readinessCopy}
-          </p>
-        </div>
-
-        <div className="hidden sm:flex items-center gap-2 text-xs text-slate-500">
-          <span className="rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 font-medium text-slate-700">
-            Hybrid Search (pgvector + FTS)
-          </span>
-        </div>
-      </header>
-
-      <div className="flex flex-1 items-center justify-center p-8">
-        <div className="w-full max-w-lg rounded-xl border border-slate-200 bg-white p-7 shadow-xs">
-          <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-slate-700">
-            <svg
-              className="h-5 w-5"
-              viewBox="0 0 20 20"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.5"
-              aria-hidden="true"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                d="M8.5 3.75h7.25a1.5 1.5 0 011.5 1.5v7.5a1.5 1.5 0 01-1.5 1.5H10l-3.75 2.5v-2.5H4.25a1.5 1.5 0 01-1.5-1.5v-7.5a1.5 1.5 0 011.5-1.5H8.5z"
-              />
-            </svg>
-          </div>
-
-          <h3 className="mt-4 text-base font-semibold tracking-tight text-slate-900">
-            {readyCount > 0 ? "Corpus ready for retrieval" : "No active knowledge base yet"}
-          </h3>
-          <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
-            {readyCount > 0
-              ? `${readyCount} ${readyCount === 1 ? "document is" : "documents are"} processed and indexed across ${readyChunks.toLocaleString()} chunks with 384-dim embeddings and full-text vectors.`
-              : "Upload enterprise PDF manuals or policies in the left sidebar. Text extraction, recursive chunking, and local BGE embeddings run automatically."}
-          </p>
-
-          <div className="mt-5 grid grid-cols-2 gap-3 border-t border-slate-100 pt-4 text-xs">
-            <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2.5">
-              <p className="text-slate-500">Indexed documents</p>
-              <p className="mt-0.5 text-base font-semibold text-slate-900 tabular-nums">
-                {readyCount}
-              </p>
-            </div>
-            <div className="rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2.5">
-              <p className="text-slate-500">Searchable chunks</p>
-              <p className="mt-0.5 text-base font-semibold text-slate-900 tabular-nums">
-                {readyChunks.toLocaleString()}
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </main>
-  );
-}
-
 export function App() {
   const [documents, setDocuments] = useState<DocumentRecord[]>([]);
   const [isInitialLoading, setIsInitialLoading] = useState(true);
@@ -109,6 +23,14 @@ export function App() {
 
   const readyCount = useMemo(
     () => documents.filter((doc) => doc.status === "ready").length,
+    [documents]
+  );
+  const totalChunks = useMemo(
+    () =>
+      documents.reduce(
+        (sum, doc) => (doc.status === "ready" ? sum + doc.chunkCount : sum),
+        0
+      ),
     [documents]
   );
   const hasProcessingDocs = useMemo(
@@ -297,7 +219,11 @@ export function App() {
         </div>
       </aside>
 
-      <ChatWorkspaceSlot documents={documents} readyCount={readyCount} />
+      <ChatWorkspace
+        readyCount={readyCount}
+        totalChunks={totalChunks}
+        isBackendOnline={health !== "offline"}
+      />
     </div>
   );
 }
