@@ -1,6 +1,9 @@
 import cors from "cors";
 import express from "express";
 import { pool } from "../db/pool.js";
+import { errorHandler, notFoundHandler } from "./middleware/error.js";
+import { chatRouter } from "./routes/chat.js";
+import { documentsRouter } from "./routes/documents.js";
 
 export const app = express();
 
@@ -9,7 +12,7 @@ app.use(
     origin: process.env.CORS_ORIGIN || "http://localhost:5173",
   })
 );
-app.use(express.json());
+app.use(express.json({ limit: "1mb" }));
 
 app.get("/api/health", async (_req, res) => {
   try {
@@ -22,3 +25,9 @@ app.get("/api/health", async (_req, res) => {
     });
   }
 });
+
+app.use("/api/documents", documentsRouter);
+app.use("/api/chat", chatRouter);
+
+app.use(notFoundHandler);
+app.use(errorHandler);

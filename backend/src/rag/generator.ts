@@ -160,9 +160,23 @@ function getRetryDelayMs(err: unknown, attempt: number): number | null {
     return null;
   }
 
-  const record = err as { status?: number; statusCode?: number; headers?: Headers };
+  const record = err as {
+    status?: number;
+    statusCode?: number;
+    message?: string;
+    headers?: Headers;
+  };
   const status = record.status ?? record.statusCode;
   if (status === undefined || !TRANSIENT_STATUS_CODES.has(status)) {
+    return null;
+  }
+
+  // Fail fast on daily quota exhaustion instead of sleeping or retrying needlessly.
+  if (
+    status === 429 &&
+    typeof record.message === "string" &&
+    /per day|daily|RPD|retry in \d+h/i.test(record.message)
+  ) {
     return null;
   }
 
