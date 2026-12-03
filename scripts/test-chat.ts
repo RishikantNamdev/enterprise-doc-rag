@@ -47,8 +47,7 @@ const TEST_CASES: TestCase[] = [
   },
   {
     name: "Case 4: Out-of-Scope Abstention",
-    question:
-      "What is the paternity leave policy and how many days of paternity leave are allowed?",
+    question: "What is the policy on cryptocurrency expense reimbursement?",
     expectAbstained: true,
   },
 ];

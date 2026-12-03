@@ -7,7 +7,7 @@
 
 An enterprise-grade document intelligence platform for natural-language question answering over uploaded organizational PDFs. It combines local dense semantic embeddings with PostgreSQL full-text search via Reciprocal Rank Fusion (RRF), then generates structured answers with page-level source citations and explicit hallucination abstention when evidence is insufficient.
 
-> **Current Status:** Full-stack MVP complete and verified end-to-end — page-by-page PDF extraction & metadata-aware chunking, local 384-d BGE embeddings (`Xenova/bge-small-en-v1.5`), hybrid `pgvector` HNSW + disjunctive `OR` FTS retrieval with RRF (`k=60`), Gemini grounded Q&A (`gemini-4-hydrogen`) with deterministic `[CHUNK_N]` page citations & abstention, Express 5 REST API, React citation-inspector UI, and a 24-question retrieval benchmark (`95.8%` Hybrid Hit@5, `0.885` MRR@5).
+> **Current Status:** Full-stack MVP complete and verified end-to-end — page-by-page PDF extraction & metadata-aware chunking, local 384-d BGE embeddings (`Xenova/bge-small-en-v1.5`), hybrid `pgvector` HNSW + disjunctive `OR` FTS retrieval with RRF (`k=60`), Gemini grounded Q&A (`gemini-3.5-flash-lite` primary with automatic `gemini-3.1-flash-lite` failover) with deterministic `[CHUNK_N]` page citations & abstention, Express 5 REST API, React citation-inspector UI, and a 24-question retrieval benchmark (`95.8%` Hybrid Hit@5, `0.885` MRR@5).
 
 ---
 
@@ -48,7 +48,7 @@ QUERY & CITATION PIPELINE
                Hybrid Retrieval + Reciprocal Rank Fusion (RRF, k=60)
                               │
                               ▼
-               @google/genai (gemini-4-hydrogen, structured JSON, store: false)
+               @google/genai (gemini-3.5-flash-lite / 3.1-flash-lite fallback, JSON, store: false)
                               │
                               ▼
                Deterministic [CHUNK_N] ──▶ [N] DB Citation Mapping
@@ -66,7 +66,7 @@ QUERY & CITATION PIPELINE
 - **Backend:** Node.js, Express (`^5.3.0`), TypeScript (`tsx` `^4.23.15`), `pg` (`^8.23.1`), `multer` (`^2.5.0`), `cors` (`^2.8.6`), `dotenv` (`^18.0.10`), Zod (`^3.24.2`), `@rag/shared`
 - **Database:** PostgreSQL 16 (`pgvector/pgvector:pg16` via Docker Compose), `pgvector` (`vector(384)` + HNSW `vector_cosine_ops`), `pgcrypto`, native PostgreSQL `tsvector` (`english`) + GIN index
 - **Document Processing & Embeddings:** `pdfjs-dist` (`^6.5.438`), `@huggingface/transformers` (`^4.3.2`) running `Xenova/bge-small-en-v1.5` locally (384 dimensions, `{ pooling: "cls", normalize: true }`)
-- **Answer Generation:** `@google/genai` (`^3.6.1`) using `gemini-4-hydrogen`
+- **Answer Generation:** `@google/genai` (`^3.6.1`) using `gemini-3.5-flash-lite` (default primary) with automatic failover on `429`/`503` to `gemini-3.1-flash-lite`
 - **Tooling & Validation:** npm workspaces (`shared`, `backend`, `frontend`), TypeScript `strict: true`, Zod (`^3.24.2`) end-to-end request/response contracts
 
 ---
@@ -97,7 +97,7 @@ enterprise-doc-rag/
 │   │   ├── rag/
 │   │   │   ├── chunker.ts           # Metadata-aware recursive chunker (1100/180)
 │   │   │   ├── embeddings.ts        # Local BGE-small-en-v1.5 singleton & pgvector helper
-│   │   │   ├── generator.ts         # Gemini 4 Hydrogen structured JSON + [CHUNK_N] mapper
+│   │   │   ├── generator.ts         # Gemini structured JSON, 429/503 failover & [CHUNK_N] mapper
 │   │   │   ├── index.ts             # ingestPdfDocument & queryDocuments entrypoints
 │   │   │   ├── ingest.ts            # Transactional PDF extraction -> chunks -> DB insert
 │   │   │   ├── pdf.ts               # Page-by-page pdfjs-dist extractor & boilerplate strip
@@ -134,7 +134,7 @@ enterprise-doc-rag/
 │   ├── inspect-chunks.ts            # PDF extraction & chunk inspection CLI
 │   ├── seed-corpus.ts               # Idempotent clean-slate corpus seeder
 │   ├── test-api.ts                  # Ephemeral-port Express API end-to-end test suite
-│   ├── test-chat.ts                 # Live Gemini 4 Hydrogen RAG + abstention test
+│   ├── test-chat.ts                 # Live Gemini RAG + abstention end-to-end test
 │   ├── test-embeddings.ts           # Local 384-d BGE vector & cosine sanity test
 │   └── test-ingest.ts               # Transactional DB ingestion & cascade test
 ├── shared/
@@ -176,7 +176,8 @@ enterprise-doc-rag/
    Open `.env` and set `GEMINI_API_KEY` to your Google AI Studio API key. Default settings from `.env.example`:
    - `PORT=4000`
    - `DATABASE_URL=postgresql://raguser:ragpass@localhost:5432/ragdb`
-   - `GEMINI_MODEL=gemini-4-hydrogen`
+   - `GEMINI_MODEL=gemini-3.5-flash-lite`
+   - `GEMINI_FALLBACK_MODEL=gemini-3.1-flash-lite`
    - `EMBEDDING_MODEL=Xenova/bge-small-en-v1.5`
    - `CORS_ORIGIN=http://localhost:5173`
 
@@ -226,7 +227,7 @@ All request inputs and response payloads are strictly typed and validated with Z
 | `POST /api/documents` | `[Implemented]` | Accepts `.pdf` upload via `multer` (`<= 50 MB`, `%PDF-` signature check), creates `'processing'` row, triggers async ingestion, returns `202` (`UploadDocumentResponseSchema`). |
 | `GET /api/documents` | `[Implemented]` | Lists uploaded documents ordered newest-first with ingestion status and page/chunk counts (`200`, `ListDocumentsResponseSchema`). |
 | `DELETE /api/documents/:id` | `[Implemented]` | Validates UUID (`400` if invalid), deletes document cascading chunks (`ON DELETE CASCADE`), returns `204` (or `404` if missing). |
-| `POST /api/chat` | `[Implemented]` | Validates `ChatRequestSchema`, runs Hybrid RRF retrieval + Gemini 4 Hydrogen generation, returns `200` (`ChatResponseSchema`), mapping upstream rate-limit/overload errors cleanly to `429`/`503`. |
+| `POST /api/chat` | `[Implemented]` | Validates `ChatRequestSchema`, runs Hybrid RRF retrieval + Gemini generation (`gemini-3.5-flash-lite` primary / `gemini-3.1-flash-lite` fallback on `429`/`503`), returns `200` (`ChatResponseSchema`), mapping upstream rate-limit/overload errors cleanly to `429`/`503`. |
 
 All error responses conform to `ApiErrorSchema` (`{ error, details? }`).
 
@@ -256,7 +257,7 @@ npx tsx scripts/eval.ts
 - **Pre-Commit Verification:** Always run `npm run typecheck` from the repo root (and `npm --workspace=frontend run build` when editing UI) before committing.
 - **Mandatory Rules ([AGENTS.md](AGENTS.md) & [.agents/skills/project-contract-guard/SKILL.md](.agents/skills/project-contract-guard/SKILL.md)):**
   - Import all API schemas and TypeScript types from `@rag/shared`.
-  - Use `@google/genai` (never `@google/generative-ai`) with `gemini-4-hydrogen`.
+  - Use `@google/genai` (never `@google/generative-ai`) with `gemini-3.5-flash-lite` (default primary) and `gemini-3.1-flash-lite` (automatic fallback on `429`/`503`).
   - Configure `Xenova/bge-small-en-v1.5` (384 dims) with `{ pooling: "cls", normalize: true }`, applying `"Represent this sentence for searching relevant passages: "` **only** to search queries.
   - Use disjunctive (`OR`) `to_tsquery` + `<=>` cosine distance and map LLM `[CHUNK_N]` references deterministically from database records.
 
@@ -284,7 +285,7 @@ Defined in the root `package.json`:
 | `seed-corpus.ts` | `npx tsx scripts/seed-corpus.ts` | Idempotently ingests all PDFs in `scripts/sample-pdfs/` into `rag_postgres` (`--force` re-ingests). |
 | `test-ingest.ts` | `npx tsx scripts/test-ingest.ts` | End-to-end transactional ingestion, `fts_vector`, `vector_dims`, and `ON DELETE CASCADE` checks. |
 | `debug-retrieval.ts` | `npx tsx scripts/debug-retrieval.ts` | Prints side-by-side Vector, FTS, and Hybrid RRF Top-5 tables + guardrail checks. |
-| `test-chat.ts` | `npx tsx scripts/test-chat.ts` | Tests live Gemini 4 Hydrogen grounded Q&A, citation mapping, and out-of-scope abstention. |
+| `test-chat.ts` | `npx tsx scripts/test-chat.ts` | Tests live Gemini grounded Q&A (`gemini-3.5-flash-lite`), citation mapping, and out-of-scope abstention. |
 | `test-api.ts` | `npx tsx scripts/test-api.ts` | Boots Express on an ephemeral port and tests validation, upload polling, delete cascade, and `/api/chat`. |
 | `eval.ts` | `npx tsx scripts/eval.ts` | Benchmarks Vector-Only, FTS-Only, and Hybrid RRF across 24 questions (`scripts/eval-set.json`). |
 

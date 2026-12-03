@@ -3,12 +3,14 @@ import { ChatResponseSchema, type ChatResponse, type Citation } from "@rag/share
 import { z } from "zod";
 import type { RetrievedChunk } from "./retriever.js";
 
-const DEFAULT_GEMINI_MODEL = "gemini-4-hydrogen";
+const DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite";
+const DEFAULT_GEMINI_FALLBACK_MODEL = "gemini-3.1-flash-lite";
 const PLACEHOLDER_API_KEY = "your_google_ai_studio_api_key_here";
 const ABSTENTION_ANSWER =
   "I could not find relevant information in the uploaded documents to answer this question.";
-const TRANSIENT_STATUS_CODES = new Set([429, 500, 502, 503, 504]);
-const MAX_GEMINI_ATTEMPTS = 4;
+const TRANSIENT_SERVER_STATUS_CODES = new Set([500, 502, 503, 504]);
+const TRANSIENT_RETRY_DELAY_MS = 1000;
+const MAX_ATTEMPTS_PER_MODEL = 2;
 
 const GeminiCitationSchema = z.object({
   chunkLabel: z.string(),
@@ -85,13 +87,28 @@ function getGeminiClient(): GoogleGenAI {
   }
 
   cachedApiKey = apiKey;
-  cachedClient = new GoogleGenAI({ apiKey });
+  cachedClient = new GoogleGenAI({
+    apiKey,
+    httpOptions: {
+      retryOptions: { attempts: 1 },
+    },
+  });
   return cachedClient;
 }
 
-function getGeminiModel(): string {
-  const configured = process.env.GEMINI_MODEL?.trim();
-  return configured && configured.length > 0 ? configured : DEFAULT_GEMINI_MODEL;
+function getModelsToTry(): string[] {
+  const primaryModel =
+    (process.env.GEMINI_MODEL || DEFAULT_GEMINI_MODEL).trim() || DEFAULT_GEMINI_MODEL;
+  const fallbackModel =
+    process.env.GEMINI_FALLBACK_MODEL !== undefined
+      ? process.env.GEMINI_FALLBACK_MODEL.trim()
+      : DEFAULT_GEMINI_FALLBACK_MODEL;
+
+  const models = [primaryModel];
+  if (fallbackModel.length > 0 && fallbackModel !== primaryModel) {
+    models.push(fallbackModel);
+  }
+  return models;
 }
 
 function formatChunksForPrompt(chunks: RetrievedChunk[]): string {
@@ -155,41 +172,40 @@ function rewriteInlineMarkers(
     .trim();
 }
 
-function getRetryDelayMs(err: unknown, attempt: number): number | null {
+function extractErrorStatus(err: unknown): number | undefined {
   if (typeof err !== "object" || err === null) {
-    return null;
+    return undefined;
+  }
+  const record = err as { status?: unknown; statusCode?: unknown };
+  if (typeof record.status === "number") {
+    return record.status;
+  }
+  if (typeof record.statusCode === "number") {
+    return record.statusCode;
+  }
+  return undefined;
+}
+
+function isFailoverEligibleError(err: unknown): boolean {
+  const status = extractErrorStatus(err);
+  if (status === 429 || status === 503) {
+    return true;
   }
 
-  const record = err as {
-    status?: number;
-    statusCode?: number;
-    message?: string;
-    headers?: Headers;
-  };
-  const status = record.status ?? record.statusCode;
-  if (status === undefined || !TRANSIENT_STATUS_CODES.has(status)) {
-    return null;
+  if (err instanceof Error) {
+    if (err.name === "RateLimitError" || err.name === "ServiceUnavailableError") {
+      return true;
+    }
+    if (
+      /rate limit|too_many_requests|service_unavailable|overloaded|high demand/i.test(
+        err.message
+      )
+    ) {
+      return true;
+    }
   }
 
-  // Fail fast on daily quota exhaustion instead of sleeping or retrying needlessly.
-  if (
-    status === 429 &&
-    typeof record.message === "string" &&
-    /per day|daily|RPD|retry in \d+h/i.test(record.message)
-  ) {
-    return null;
-  }
-
-  const retryAfterRaw =
-    record.headers && typeof record.headers.get === "function"
-      ? record.headers.get("retry-after")
-      : null;
-  const retryAfterSec = retryAfterRaw ? Number(retryAfterRaw) : Number.NaN;
-  if (Number.isFinite(retryAfterSec) && retryAfterSec > 0) {
-    return Math.min(retryAfterSec * 1000, 15000);
-  }
-
-  return Math.min(2000 * 2 ** (attempt - 1), 15000);
+  return false;
 }
 
 async function createInteractionWithRetry(
@@ -198,16 +214,31 @@ async function createInteractionWithRetry(
 ) {
   let lastError: unknown;
 
-  for (let attempt = 1; attempt <= MAX_GEMINI_ATTEMPTS; attempt++) {
+  for (let attempt = 1; attempt <= MAX_ATTEMPTS_PER_MODEL; attempt++) {
     try {
-      return await client.interactions.create({ ...params, stream: false });
+      return await client.interactions.create(
+        { ...params, stream: false },
+        { retries: { strategy: "none" } }
+      );
     } catch (err) {
       lastError = err;
-      const delayMs = attempt < MAX_GEMINI_ATTEMPTS ? getRetryDelayMs(err, attempt) : null;
-      if (delayMs === null) {
+      const status = extractErrorStatus(err);
+
+      // 0 retries on 429 so failover to the fallback model happens immediately.
+      if (status === 429 || (err instanceof Error && err.name === "RateLimitError")) {
         throw err;
       }
-      await new Promise((resolve) => setTimeout(resolve, delayMs));
+
+      const canRetryTransient =
+        attempt < MAX_ATTEMPTS_PER_MODEL &&
+        status !== undefined &&
+        TRANSIENT_SERVER_STATUS_CODES.has(status);
+
+      if (!canRetryTransient) {
+        throw err;
+      }
+
+      await new Promise((resolve) => setTimeout(resolve, TRANSIENT_RETRY_DELAY_MS));
     }
   }
 
@@ -231,7 +262,7 @@ export async function generateGroundedAnswer(input: {
   }
 
   const client = getGeminiClient();
-  const model = getGeminiModel();
+  const modelsToTry = getModelsToTry();
   const chunkByLabel = new Map<string, RetrievedChunk>();
   input.chunks.forEach((chunk, idx) => {
     chunkByLabel.set(`CHUNK_${idx + 1}`, chunk);
@@ -244,20 +275,43 @@ export async function generateGroundedAnswer(input: {
     formatChunksForPrompt(input.chunks),
   ].join("\n");
 
-  const interaction = await createInteractionWithRetry(client, {
-    model,
-    system_instruction: SYSTEM_INSTRUCTION,
-    input: userPrompt,
-    response_format: {
-      type: "text",
-      mime_type: "application/json",
-      schema: RESPONSE_JSON_SCHEMA,
-    },
-    generation_config: {
-      temperature: 0.1,
-    },
-    store: false,
-  });
+  let interaction: Awaited<ReturnType<typeof createInteractionWithRetry>> | undefined;
+  let lastError: unknown;
+
+  for (let i = 0; i < modelsToTry.length; i++) {
+    const model = modelsToTry[i];
+    try {
+      interaction = await createInteractionWithRetry(client, {
+        model,
+        system_instruction: SYSTEM_INSTRUCTION,
+        input: userPrompt,
+        response_format: {
+          type: "text",
+          mime_type: "application/json",
+          schema: RESPONSE_JSON_SCHEMA,
+        },
+        generation_config: {
+          temperature: 0.1,
+        },
+        store: false,
+      });
+      break;
+    } catch (err) {
+      lastError = err;
+      const nextModel = modelsToTry[i + 1];
+      if (!nextModel || !isFailoverEligibleError(err)) {
+        throw err;
+      }
+      const status = extractErrorStatus(err) ?? "unknown";
+      console.warn(
+        `[gemini] ${model} failed (status=${status}); failing over to ${nextModel}`
+      );
+    }
+  }
+
+  if (!interaction) {
+    throw lastError ?? new Error("Gemini request failed across all configured models.");
+  }
 
   const rawText = interaction.output_text?.trim();
   if (!rawText) {

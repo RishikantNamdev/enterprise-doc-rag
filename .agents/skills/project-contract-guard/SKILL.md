@@ -26,7 +26,7 @@ Follow this checklist before making any edits in the `enterprise-doc-rag` reposi
 - Never invent, rename, or add unapproved API fields or database column names.
 
 ## 4. RAG & Embedding Specifications
-- Always use `@google/genai` with `gemini-4-hydrogen` (never `@google/generative-ai` or deprecated `gemini-2.5-*`/`2.0-*`/`1.5-*` models).
+- Always use `@google/genai` with `gemini-3.5-flash-lite` as default primary and `gemini-3.1-flash-lite` as automatic fallback (configurable via `GEMINI_MODEL` / `GEMINI_FALLBACK_MODEL`; never `@google/generative-ai` or deprecated `gemini-2.5-*`/`2.0-*`/`1.5-*` models).
 - Use `Xenova/bge-small-en-v1.5` (384 dimensions) with `{ pooling: "cls", normalize: true }`.
 - Prepend `"Represent this sentence for searching relevant passages: "` **ONLY** to search queries (never to ingested document chunks).
 - For hybrid retrieval, use disjunctive (`OR`) `to_tsquery` on `fts_vector` combined with `<=>` cosine distance on `embedding` (`vector(384)`).
